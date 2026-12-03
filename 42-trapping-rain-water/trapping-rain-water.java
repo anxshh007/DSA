@@ -1,4 +1,3 @@
-
 class Solution {
     public int trap(int[] h) {
         int l = 0, r = h.length - 1, lm = 0, rm = 0, w = 0;
