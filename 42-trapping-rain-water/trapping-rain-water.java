@@ -1,4 +1,4 @@
-//anxshh
+
 //The approach uses two pointers moving inward from both ends, tracking the maximum heights seen so far to accumulate trapped water in O(N) time and O(1) space.
 class Solution {
     public int trap(int[] h) {
