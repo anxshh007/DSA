@@ -1,4 +1,4 @@
-//anxshh
+
 //The approach uses a greedy strategy to track the furthest reachable index within the current jump's range, incrementing the jump count whenever reaching the end of that range.
 
 class Solution {
