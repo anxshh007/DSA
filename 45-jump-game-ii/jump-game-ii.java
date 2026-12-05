@@ -1,6 +1,4 @@
 
-//The approach uses a greedy strategy to track the furthest reachable 
-
 class Solution {
     public int jump(int[] a) {
         int j = 0, c = 0, f = 0;
