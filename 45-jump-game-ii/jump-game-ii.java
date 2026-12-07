@@ -1,4 +1,3 @@
-
 class Solution {
     public int jump(int[] a) {
         int j = 0, c = 0, f = 0;
