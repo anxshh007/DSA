@@ -12,4 +12,4 @@ class Solution {
         return new ArrayList<>(m.values());
     }
 }
-//The approach groups anagrams into a hash map using a frequency-based character count array formatted as a unique string key for each word in a single pass.
+//The approach groups anag
