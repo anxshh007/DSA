@@ -12,4 +12,3 @@ class Solution {
         return new ArrayList<>(m.values());
     }
 }
-//The approach groups anag
