@@ -1,4 +1,4 @@
-//The approach uses bit manipulation er from $0$ to $2^n - 1$ acts as a bitmask representing whether nt in the sub
+
 
 class Solution {
     public List<List<Integer>> subsets(int[] nums) {
