@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int removeDuplicates(int[] n) {
         int i = 0;
