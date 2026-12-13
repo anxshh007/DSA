@@ -1,6 +1,6 @@
 # LeetCode 59: Spiral Matrix II
 
-An optimized, memory-efficient Java solution for generating an $n \times n$ spiral matrix filled with elements from $1$ to $n^2$ in spiral order.
+An optimized, memory-efficient Java solution for generating an $n \times n spiral matrix filled with elements from $1$ to $n^2$ in spiral order.
 
 ---
 
