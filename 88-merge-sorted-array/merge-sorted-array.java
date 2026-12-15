@@ -1,4 +1,4 @@
-//The approach fills array nums1 backwards from the last index using three pointers to merge 
+ 
 
 class Solution {
     public void merge(int[] a, int m, int[] b, int n) {
