@@ -5,7 +5,6 @@ class Solution {
         f(a, t, 0, new ArrayList<>(), r);
         return r;
     }
-
     private void f(int[] a, int t, int s, List<Integer> c, List<List<Integer>> r) {
         if (t == 0) { r.add(new ArrayList<>(c)); return; }
         for (int i = s; i < a.length; i++) {
