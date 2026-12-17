@@ -1,4 +1,4 @@
-//The approach calculates the numto climb $n$ stairs by treat as a Fibonacci sequence, updating two variables iteratively in $O(n)$ time and $O(1)$ space.
+//The approach 
 
 class Solution {
     public int climbStairs(int n) {
