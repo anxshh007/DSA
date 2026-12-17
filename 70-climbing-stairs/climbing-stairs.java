@@ -1,4 +1,4 @@
-//The approach 
+
 
 class Solution {
     public int climbStairs(int n) {
