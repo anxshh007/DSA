@@ -1,5 +1,3 @@
-
-
 class Solution {
     public int largestRectangleArea(int[] h) {
         int n = h.length, m = 0, p = 0;
