@@ -1,4 +1,4 @@
-//The approach uses a monotonic incrfficiently track bar indices an
+
 
 class Solution {
     public int largestRectangleArea(int[] h) {
