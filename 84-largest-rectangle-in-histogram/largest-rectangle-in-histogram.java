@@ -1,4 +1,4 @@
-//The approach uses a monotonic increasing stack to efficiently track bar indices and calculate the maximum possible rectangle area whenever a decreasing height breaks the sequence.
+//The approach uses a monotonic increasing stack to efficiently track bar indices and calculate the ible rectangle area whenever a decreasing height breaks the sequence.
 
 class Solution {
     public int largestRectangleArea(int[] h) {
