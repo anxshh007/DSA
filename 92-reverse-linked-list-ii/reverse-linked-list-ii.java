@@ -1,7 +1,6 @@
 /**
  * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
+  val;
  *     Node(int val, ListNode = val; this.next 
  */
 class Solution {
