@@ -1,5 +1,4 @@
-/**
- * Definition for singly-linked list.
+tion for singly-linked list.
   val;
  *     Node(int val, ListNode = val; this.next 
  */
