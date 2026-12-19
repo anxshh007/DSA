@@ -2,8 +2,7 @@
  * Definition for singly-linked list.
  * public class ListNode {
  *     int val;
- *     Node(int val, ListNode = val; this.next = next; }
- * }
+ *     Node(int val, ListNode = val; this.next 
  */
 class Solution {
     public ListNode reverseBetween(ListNode h, int m, int n) {
