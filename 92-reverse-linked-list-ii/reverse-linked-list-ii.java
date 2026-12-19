@@ -2,8 +2,7 @@
  * Definition for singly-linked list.
  * public class ListNode {
  *     int val;
- *     ListNode () { ListNode(int val) { this
- *     ListNode(int val, ListNode = val; this.next = next; }
+ *     Node(int val, ListNode = val; this.next = next; }
  * }
  */
 class Solution {
