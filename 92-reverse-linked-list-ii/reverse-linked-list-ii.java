@@ -1,7 +1,4 @@
-tion for singly-linked list.
-  val;
- *     Node(int val, ListNode = val; this.next 
- */
+
 class Solution {
     public ListNode reverseBetween(ListNode h, int m, int n) {
         if (h == null || m == n) return h;
