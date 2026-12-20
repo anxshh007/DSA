@@ -1,4 +1,4 @@
-//The approach treats each row as the base of a histogram of consecutive ones, dynamically 
+//The approach treats each row as the base of a histogram of consecutive ones,
 
 class Solution {
     public int maximalRectangle(char[][] m) {
