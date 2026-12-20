@@ -1,4 +1,4 @@
-//The approach treats 
+
 
 class Solution {
     public int maximalRectangle(char[][] m) {
