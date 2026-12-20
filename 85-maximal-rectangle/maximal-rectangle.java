@@ -1,4 +1,4 @@
-//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heights, left boundaries, and right boundaries to compute the maximum rectangle area in linear time per row.
+//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heights, left boundaries, and right boundaries to compute the maximum rectangle area in linear time per r
 
 class Solution {
     public int maximalRectangle(char[][] m) {
