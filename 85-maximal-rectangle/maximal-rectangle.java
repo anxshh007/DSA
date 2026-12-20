@@ -1,4 +1,4 @@
-//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heights, left boundaries, and right boundaries to compute the maximum rectangle area in lin
+//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heights, left boundaries, and right boundaries to compute the maximum rectangle area 
 
 class Solution {
     public int maximalRectangle(char[][] m) {
