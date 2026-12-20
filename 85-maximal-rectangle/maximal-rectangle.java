@@ -1,4 +1,4 @@
-//The approach treats each se of a histogram 
+//The approach treats each se of 
 
 class Solution {
     public int maximalRectangle(char[][] m) {
