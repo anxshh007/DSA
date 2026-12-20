@@ -1,4 +1,4 @@
-//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heigft boundaries, and rig
+//The approach treats each row as the base of a histogram of consecutive ones, dynamically tracking heigft boundaig
 
 class Solution {
     public int maximalRectangle(char[][] m) {
