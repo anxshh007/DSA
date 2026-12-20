@@ -1,4 +1,4 @@
-//The approach treats each se of a histogram of consecu
+//The approach treats each se of a histogram 
 
 class Solution {
     public int maximalRectangle(char[][] m) {
