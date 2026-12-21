@@ -1,4 +1,4 @@
-//The approach 
+//The approac
 
 class Solution {
     Boolean[][][] m;
