@@ -1,4 +1,4 @@
-//The approach uses memoized rec ck if string partition
+//The approach uses memoized rec ck if 
 
 class Solution {
     Boolean[][][] m;
