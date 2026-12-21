@@ -1,4 +1,4 @@
-//The approac
+//The app
 
 class Solution {
     Boolean[][][] m;
