@@ -1,4 +1,4 @@
-//The approach uses memoized rec to recursively check if string partition
+//The approach uses memoized rec to recheck if string partition
 
 class Solution {
     Boolean[][][] m;
