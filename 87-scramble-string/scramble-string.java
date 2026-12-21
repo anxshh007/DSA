@@ -1,4 +1,4 @@
-//The approach uses memoized recursion to recursively check if string partitioning splits match directly or in  order.
+//The approach uses memoized recursion to recursively check if string partitioning splits match directly
 
 class Solution {
     Boolean[][][] m;
