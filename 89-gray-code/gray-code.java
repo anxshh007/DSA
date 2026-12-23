@@ -1,5 +1,3 @@
-//The approach generates the n-bit 
-
 class Solution {
     public List<Integer> grayCode(int n) {
         List<Integer> l = new ArrayList<>();
