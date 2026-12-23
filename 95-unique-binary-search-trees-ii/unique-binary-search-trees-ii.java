@@ -14,7 +14,7 @@
  * }
  */
 
-//the apporached used, Recursively constructs all unique subtrees for every range [s,e] by picking each number as a root and combining all valid left and right subtrees.
+//the apporached used, Recursively constructs all unique subtrees for every range [s,e] by picking each number as a root and combining all valid left and right subtre
 
 class Solution {
     List<TreeNode>[][] m;
