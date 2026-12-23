@@ -1,4 +1,4 @@
-//The approach generates the n-bit Gray code seque bypleandard bitwis ormla i ^ (i >>g frmo 2^n - nsuring adjacent values differ by only one bi
+//The approach generates the n-bit Gray code seque bypleandard bitwis ormla i ^ (i >>g frmo 2^n - nsuring adjacent values differ by only one b
 
 class Solution {
     public List<Integer> grayCode(int n) {
