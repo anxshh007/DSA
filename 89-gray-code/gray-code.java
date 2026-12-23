@@ -1,4 +1,4 @@
-//The approach generates the n-bit Gray code sequence by applying the standard bitwis ormula i ^ (i >> 1) for every integer from 0 to 2^n - 1, ensuring adjacent values differ by only one bi
+//The approach generates the n-bit Gray code sequence by applying the standard bitwis ormula i ^ (i >> 1) for every integer frm 0 to 2^n - 1, ensuring adjacent values differ by only one bi
 
 class Solution {
     public List<Integer> grayCode(int n) {
