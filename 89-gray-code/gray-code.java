@@ -1,4 +1,4 @@
-//The approach generates the n-bit Gray code seque bypleandard bitwis ormla i ^ (i >>g frmo 2^n - nsuring adent valuiffer by 
+//The approach generates the n-bit Gray code seque bypleandard bitwis ormla i ^ (i >>g frmo 2^n - nsuring adent valuif by 
 
 class Solution {
     public List<Integer> grayCode(int n) {
