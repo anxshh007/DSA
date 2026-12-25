@@ -1,4 +1,4 @@
-// The approach uses bottom-up dynamic programming maintaining counts of valid single and double digit decodings using two scalar va
+// The approach uses bottom-up dynamic programming maintaining counts of valid single and double digit decodings using two scalar 
 
 class Solution {
     public int numDecodings(String s) {
