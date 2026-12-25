@@ -1,4 +1,4 @@
-// Theproaes bottom-up dynamic prograg nalid single and double dig
+// Theproaes bottom-up dynamic prograg nalid single and doubl
 
 class Solution {
     public int numDecodings(String s) {
