@@ -1,4 +1,4 @@
-// The approach uses bottom-up dynamic programming ning counts of valid single and double digit decodings usiwo cal 
+// The approach uses bottom-up dynamic programming ning counts of valid single and double digit decodings usiwo 
 
 class Solution {
     public int numDecodings(String s) {
