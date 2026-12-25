@@ -1,4 +1,4 @@
-// Theproach uses bottom-up dynamic prograg ning countsalid single and double digit decodings usiwo 
+// Theproach uses bottom-up dynamic prograg ning countsalid single and double digit decoding
 
 class Solution {
     public int numDecodings(String s) {
