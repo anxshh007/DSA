@@ -1,4 +1,4 @@
-//the approach used is backtracking aur on character array s
+//the approach used is backtracking aur on chara
 
 class Solution {
     public List<String> restoreIpAddresses(String s) {
