@@ -1,4 +1,4 @@
-//the approach used is backtrac
+//the approach 
 
 class Solution {
     public List<String> restoreIpAddresses(String s) {
