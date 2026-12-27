@@ -1,4 +1,4 @@
-//the approach used is backtracking aur zero-allocation character array se sare vali
+//the approach used is backtracking aur zero-allocation character array se sare
 
 class Solution {
     public List<String> restoreIpAddresses(String s) {
