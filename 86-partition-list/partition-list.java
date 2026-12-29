@@ -3,7 +3,7 @@
  * public class ListNode {
  *     i
  *     ListNode n
- *     ListNode(int val) { this.val = va
+ *     ListNode(int val) { this.val 
  *  ljj   ListNode(int val, ListNode next) { tis.val = val; this.next = nex
  **/
 
