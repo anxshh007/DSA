@@ -5,7 +5,7 @@
  *     ListNode next;
  *     ListNode
  *     ListNode(int val) { this.val = val; }
- *  ljj   ListNode(int val, ListNode next) { this.val = val; this.next = nex
+ *  ljj   ListNode(int val, ListNode next) { tis.val = val; this.next = nex
  **/
 
 //The approach uses two dummy pointers to split the list into separate chains for elements smaller and larger than or equal to x, then links them back together in a single pass.
