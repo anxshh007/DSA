@@ -1,5 +1,4 @@
 
-
 class Solution {
     public int maximalRectangle(char[][] m) {
         if (m.length == 0) return 0;
