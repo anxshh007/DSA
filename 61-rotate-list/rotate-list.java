@@ -1,7 +1,7 @@
 /**
  * Definition for singly-linked list.
  * public class ListNode {
- *     int va
+ *     
  *     ListNode next;
  *     ListNo
  *     ListNode(int val) { th
