@@ -5,7 +5,7 @@
  *     TreeNode left;
  *     TreeNode right;
  *     TreeNode() {}
- *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int  { this.val = val; }
  *     TreeNode(int val, TreeNodet, TreeNodet) {
  *         this.val = val;
  *         this.left = left;
