@@ -4,7 +4,7 @@
  *     
  *     ListNode next;
  *     Lis
- *     ListNode(int val) { th
+ *     ListNode(int val)
  *     ListNode(int val, ListNode ) { this.val = val; this.next = next; }
  * }
  */
