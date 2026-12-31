@@ -1,5 +1,4 @@
-//The approach treats the $m \times n$ 2D matrix as a virtual 1D sorted arrayand applies stand binary apdex m to 2ordites (m / n, m % n)
-
+//The approach treats the $m \times n$ 2D matrix as a virtual 1D sorted arrayand applies stand binary apdex m to 2ordites
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
         int m = matrix.length, n = matrix[0].length, l = 0, r = m * n - 1;
