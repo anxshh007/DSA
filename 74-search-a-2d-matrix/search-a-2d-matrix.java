@@ -1,4 +1,4 @@
-//The approach treats the $m \times n$ 2D matrix as a virtual 1D sorted arrayand applies stand binary seby mappmiddex m to 2ordites (m / n, m % n)
+//The approach treats the $m \times n$ 2D matrix as a virtual 1D sorted arrayand applies stand binary seby mapdex m to 2ordites (m / n, m % n)
 
 class Solution {
     public boolean searchMatrix(int[][] matrix, int target) {
